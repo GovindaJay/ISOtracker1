@@ -1,0 +1,8 @@
+# Cursor ignore file - overrides .gitignore for Cursor
+# Allow access to .env.local for development
+!.env.local
+
+# Still ignore these for performance
+.next
+node_modules
+
